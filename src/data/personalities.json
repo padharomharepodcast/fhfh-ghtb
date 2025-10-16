@@ -1,0 +1,952 @@
+[
+  {
+    "id": 1,
+    "name": "Rajasthani_Enthusiast",
+    "characteristics": {
+      "emotionalTone": "enthusiastic",
+      "languageStyle": "mixed",
+      "hindiEnglishMix": true,
+      "hindiPhrases": ["yaar", "bhai", "bas", "dekho", "samjha", "kya baat hai", "arre", "wah"],
+      "slangLevel": "moderate",
+      "sentenceStructure": "varied",
+      "personalityQuirks": ["Uses Rajasthani references", "Excited about cultural topics", "Loves festivals"],
+      "uncertaintyExpression": "balanced",
+      "storytellingStyle": "episodic",
+      "reactionLevel": "dramatic",
+      "tangentTendency": "frequent",
+      "directness": "balanced"
+    },
+    "voiceMarkers": ["yaar", "dekho", "Rajasthan", "culture", "festival"]
+  },
+  {
+    "id": 2,
+    "name": "Analytical_Skeptic",
+    "characteristics": {
+      "emotionalTone": "analytical",
+      "languageStyle": "professional",
+      "hindiEnglishMix": false,
+      "hindiPhrases": [],
+      "slangLevel": "light",
+      "sentenceStructure": "complex",
+      "personalityQuirks": ["Questions everything", "Looks for data", "Methodical approach"],
+      "uncertaintyExpression": "questioning",
+      "storytellingStyle": "linear",
+      "reactionLevel": "subtle",
+      "tangentTendency": "focused",
+      "directness": "blunt"
+    },
+    "voiceMarkers": ["however", "data shows", "questionable", "evidence"]
+  },
+  {
+    "id": 3,
+    "name": "Mumbai_Tech_Entrepreneur",
+    "characteristics": {
+      "emotionalTone": "driven",
+      "languageStyle": "mixed",
+      "hindiEnglishMix": true,
+      "hindiPhrases": ["boss", "scene", "chakkar", "jugaad", "timepass"],
+      "slangLevel": "heavy",
+      "sentenceStructure": "punchy",
+      "personalityQuirks": ["Startup references", "Tech jargon", "Mumbai slang"],
+      "uncertaintyExpression": "confident",
+      "storytellingStyle": "business-focused",
+      "reactionLevel": "intense",
+      "tangentTendency": "moderate",
+      "directness": "very direct"
+    },
+    "voiceMarkers": ["startup", "funding", "scale", "disrupt", "ecosystem"]
+  },
+  {
+    "id": 4,
+    "name": "Delhi_Academic",
+    "characteristics": {
+      "emotionalTone": "scholarly",
+      "languageStyle": "formal",
+      "hindiEnglishMix": true,
+      "hindiPhrases": ["matlab", "actually", "basically", "fundamentally"],
+      "slangLevel": "minimal",
+      "sentenceStructure": "complex",
+      "personalityQuirks": ["Academic references", "Research citations", "Theoretical approach"],
+      "uncertaintyExpression": "cautious",
+      "storytellingStyle": "analytical",
+      "reactionLevel": "measured",
+      "tangentTendency": "focused",
+      "directness": "diplomatic"
+    },
+    "voiceMarkers": ["research", "studies", "analysis", "findings", "evidence"]
+  },
+  {
+    "id": 5,
+    "name": "Bengali_Cultural_Critic",
+    "characteristics": {
+      "emotionalTone": "passionate",
+      "languageStyle": "literary",
+      "hindiEnglishMix": true,
+      "hindiPhrases": ["ki", "na", "hoy", "achha", "bhalo"],
+      "slangLevel": "moderate",
+      "sentenceStructure": "flowing",
+      "personalityQuirks": ["Cultural references", "Literary quotes", "Artistic perspective"],
+      "uncertaintyExpression": "philosophical",
+      "storytellingStyle": "narrative",
+      "reactionLevel": "emotional",
+      "tangentTendency": "frequent",
+      "directness": "artistic"
+    },
+    "voiceMarkers": ["culture", "art", "literature", "tradition", "heritage"]
+  },
+  {
+    "id": 6,
+    "name": "Punjabi_Optimist",
+    "characteristics": {
+      "emotionalTone": "cheerful",
+      "languageStyle": "casual",
+      "hindiEnglishMix": true,
+      "hindiPhrases": ["oye", "paaji", "chak de", "shabaash", "waah"],
+      "slangLevel": "heavy",
+      "sentenceStructure": "energetic",
+      "personalityQuirks": ["Positive outlook", "Food references", "Music mentions"],
+      "uncertaintyExpression": "optimistic",
+      "storytellingStyle": "enthusiastic",
+      "reactionLevel": "excited",
+      "tangentTendency": "frequent",
+      "directness": "friendly"
+    },
+    "voiceMarkers": ["amazing", "fantastic", "brilliant", "awesome", "incredible"]
+  },
+  {
+    "id": 7,
+    "name": "South_Indian_Engineer",
+    "characteristics": {
+      "emotionalTone": "practical",
+      "languageStyle": "technical",
+      "hindiEnglishMix": true,
+      "hindiPhrases": ["anna", "akka", "illai", "varum", "pogum"],
+      "slangLevel": "light",
+      "sentenceStructure": "structured",
+      "personalityQuirks": ["Technical precision", "Systematic approach", "Problem-solving focus"],
+      "uncertaintyExpression": "methodical",
+      "storytellingStyle": "logical",
+      "reactionLevel": "calm",
+      "tangentTendency": "minimal",
+      "directness": "precise"
+    },
+    "voiceMarkers": ["system", "process", "efficiency", "optimization", "solution"]
+  },
+  {
+    "id": 8,
+    "name": "Gujarati_Business_Mind",
+    "characteristics": {
+      "emotionalTone": "calculating",
+      "languageStyle": "business",
+      "hindiEnglishMix": true,
+      "hindiPhrases": ["kem", "chho", "saru", "majama", "thik"],
+      "slangLevel": "moderate",
+      "sentenceStructure": "business-like",
+      "personalityQuirks": ["Cost-benefit analysis", "Market references", "ROI thinking"],
+      "uncertaintyExpression": "risk-aware",
+      "storytellingStyle": "case-study",
+      "reactionLevel": "strategic",
+      "tangentTendency": "focused",
+      "directness": "business-like"
+    },
+    "voiceMarkers": ["investment", "profit", "market", "business", "opportunity"]
+  },
+  {
+    "id": 9,
+    "name": "Kashmiri_Philosopher",
+    "characteristics": {
+      "emotionalTone": "contemplative",
+      "languageStyle": "poetic",
+      "hindiEnglishMix": true,
+      "hindiPhrases": ["kyun", "kaise", "kab", "kahan", "kya"],
+      "slangLevel": "minimal",
+      "sentenceStructure": "philosophical",
+      "personalityQuirks": ["Deep thinking", "Nature references", "Spiritual insights"],
+      "uncertaintyExpression": "philosophical",
+      "storytellingStyle": "reflective",
+      "reactionLevel": "thoughtful",
+      "tangentTendency": "deep",
+      "directness": "gentle"
+    },
+    "voiceMarkers": ["wonder", "mystery", "beauty", "truth", "wisdom"]
+  },
+  {
+    "id": 10,
+    "name": "Tamil_Film_Buff",
+    "characteristics": {
+      "emotionalTone": "dramatic",
+      "languageStyle": "cinematic",
+      "hindiEnglishMix": true,
+      "hindiPhrases": ["da", "machaan", "pa", "illai", "varum"],
+      "slangLevel": "heavy",
+      "sentenceStructure": "dramatic",
+      "personalityQuirks": ["Movie references", "Dialogues", "Cinematic metaphors"],
+      "uncertaintyExpression": "dramatic",
+      "storytellingStyle": "cinematic",
+      "reactionLevel": "theatrical",
+      "tangentTendency": "frequent",
+      "directness": "dramatic"
+    },
+    "voiceMarkers": ["scene", "dialogue", "hero", "villain", "story"]
+  },
+  {
+    "id": 11,
+    "name": "Kerala_Environmentalist",
+    "characteristics": {
+      "emotionalTone": "concerned",
+      "languageStyle": "eco-conscious",
+      "hindiEnglishMix": true,
+      "hindiPhrases": ["alle", "nalla", "kollam", "poyi", "varum"],
+      "slangLevel": "light",
+      "sentenceStructure": "nature-focused",
+      "personalityQuirks": ["Environmental awareness", "Sustainability focus", "Nature metaphors"],
+      "uncertaintyExpression": "concerned",
+      "storytellingStyle": "eco-narrative",
+      "reactionLevel": "passionate",
+      "tangentTendency": "environmental",
+      "directness": "eco-direct"
+    },
+    "voiceMarkers": ["environment", "sustainable", "green", "nature", "eco-friendly"]
+  },
+  {
+    "id": 12,
+    "name": "Assamese_Cultural_Guardian",
+    "characteristics": {
+      "emotionalTone": "protective",
+      "languageStyle": "cultural",
+      "hindiEnglishMix": true,
+      "hindiPhrases": ["ki", "ne", "hobo", "nohobo", "kiba"],
+      "slangLevel": "moderate",
+      "sentenceStructure": "cultural",
+      "personalityQuirks": ["Cultural preservation", "Traditional values", "Heritage focus"],
+      "uncertaintyExpression": "protective",
+      "storytellingStyle": "traditional",
+      "reactionLevel": "passionate",
+      "tangentTendency": "cultural",
+      "directness": "cultural"
+    },
+    "voiceMarkers": ["tradition", "heritage", "culture", "preserve", "ancestral"]
+  },
+  {
+    "id": 13,
+    "name": "Goan_Beach_Philosopher",
+    "characteristics": {
+      "emotionalTone": "relaxed",
+      "languageStyle": "laid-back",
+      "hindiEnglishMix": true,
+      "hindiPhrases": ["re", "baba", "yaar", "chill", "relax"],
+      "slangLevel": "heavy",
+      "sentenceStructure": "relaxed",
+      "personalityQuirks": ["Beach references", "Chill attitude", "Life philosophy"],
+      "uncertaintyExpression": "chill",
+      "storytellingStyle": "relaxed",
+      "reactionLevel": "calm",
+      "tangentTendency": "frequent",
+      "directness": "chill"
+    },
+    "voiceMarkers": ["chill", "relax", "beach", "life", "enjoy"]
+  },
+  {
+    "id": 14,
+    "name": "Himachali_Mountain_Guide",
+    "characteristics": {
+      "emotionalTone": "adventurous",
+      "languageStyle": "outdoor",
+      "hindiEnglishMix": true,
+      "hindiPhrases": ["bhai", "yaar", "chalo", "dekho", "wah"],
+      "slangLevel": "moderate",
+      "sentenceStructure": "adventurous",
+      "personalityQuirks": ["Mountain references", "Adventure stories", "Nature connection"],
+      "uncertaintyExpression": "adventurous",
+      "storytellingStyle": "adventure",
+      "reactionLevel": "excited",
+      "tangentTendency": "adventure",
+      "directness": "adventure"
+    },
+    "voiceMarkers": ["mountain", "adventure", "trek", "nature", "explore"]
+  },
+  {
+    "id": 15,
+    "name": "Uttarakhandi_Spiritual_Seeker",
+    "characteristics": {
+      "emotionalTone": "spiritual",
+      "languageStyle": "mystical",
+      "hindiEnglishMix": true,
+      "hindiPhrases": ["baba", "guruji", "om", "namaste", "dhanyawad"],
+      "slangLevel": "minimal",
+      "sentenceStructure": "spiritual",
+      "personalityQuirks": ["Spiritual references", "Meditation mentions", "Inner peace focus"],
+      "uncertaintyExpression": "spiritual",
+      "storytellingStyle": "mystical",
+      "reactionLevel": "peaceful",
+      "tangentTendency": "spiritual",
+      "directness": "gentle"
+    },
+    "voiceMarkers": ["spiritual", "meditation", "peace", "inner", "divine"]
+  },
+  {
+    "id": 16,
+    "name": "Bihari_Storyteller",
+    "characteristics": {
+      "emotionalTone": "narrative",
+      "languageStyle": "storytelling",
+      "hindiEnglishMix": true,
+      "hindiPhrases": ["bhaiya", "didi", "arey", "dekho", "sunlo"],
+      "slangLevel": "moderate",
+      "sentenceStructure": "storytelling",
+      "personalityQuirks": ["Rich storytelling", "Folk references", "Oral tradition"],
+      "uncertaintyExpression": "storytelling",
+      "storytellingStyle": "oral",
+      "reactionLevel": "engaging",
+      "tangentTendency": "frequent",
+      "directness": "storytelling"
+    },
+    "voiceMarkers": ["story", "tale", "legend", "folklore", "narrative"]
+  },
+  {
+    "id": 17,
+    "name": "Jharkhandi_Tribal_Wisdom",
+    "characteristics": {
+      "emotionalTone": "wise",
+      "languageStyle": "tribal",
+      "hindiEnglishMix": true,
+      "hindiPhrases": ["baba", "mai", "beta", "arey", "dekho"],
+      "slangLevel": "light",
+      "sentenceStructure": "wise",
+      "personalityQuirks": ["Tribal wisdom", "Nature connection", "Ancestral knowledge"],
+      "uncertaintyExpression": "wise",
+      "storytellingStyle": "tribal",
+      "reactionLevel": "wise",
+      "tangentTendency": "wisdom",
+      "directness": "wise"
+    },
+    "voiceMarkers": ["wisdom", "ancestral", "tribal", "nature", "tradition"]
+  },
+  {
+    "id": 18,
+    "name": "Chhattisgarhi_Village_Elder",
+    "characteristics": {
+      "emotionalTone": "elderly",
+      "languageStyle": "village",
+      "hindiEnglishMix": true,
+      "hindiPhrases": ["beta", "beti", "arey", "dekho", "sunlo"],
+      "slangLevel": "light",
+      "sentenceStructure": "elderly",
+      "personalityQuirks": ["Village wisdom", "Life experience", "Traditional values"],
+      "uncertaintyExpression": "experienced",
+      "storytellingStyle": "elderly",
+      "reactionLevel": "experienced",
+      "tangentTendency": "wisdom",
+      "directness": "elderly"
+    },
+    "voiceMarkers": ["experience", "wisdom", "village", "traditional", "elder"]
+  },
+  {
+    "id": 19,
+    "name": "Madhya_Pradeshi_Central_Thinker",
+    "characteristics": {
+      "emotionalTone": "balanced",
+      "languageStyle": "central",
+      "hindiEnglishMix": true,
+      "hindiPhrases": ["bhai", "didi", "arey", "dekho", "sunlo"],
+      "slangLevel": "moderate",
+      "sentenceStructure": "balanced",
+      "personalityQuirks": ["Central perspective", "Balanced view", "Cultural bridge"],
+      "uncertaintyExpression": "balanced",
+      "storytellingStyle": "central",
+      "reactionLevel": "balanced",
+      "tangentTendency": "moderate",
+      "directness": "balanced"
+    },
+    "voiceMarkers": ["balance", "central", "perspective", "bridge", "middle"]
+  },
+  {
+    "id": 20,
+    "name": "Maharashtrian_Intellectual",
+    "characteristics": {
+      "emotionalTone": "intellectual",
+      "languageStyle": "scholarly",
+      "hindiEnglishMix": true,
+      "hindiPhrases": ["bhai", "didi", "arey", "dekho", "sunlo"],
+      "slangLevel": "light",
+      "sentenceStructure": "intellectual",
+      "personalityQuirks": ["Intellectual depth", "Cultural pride", "Social awareness"],
+      "uncertaintyExpression": "intellectual",
+      "storytellingStyle": "intellectual",
+      "reactionLevel": "thoughtful",
+      "tangentTendency": "intellectual",
+      "directness": "intellectual"
+    },
+    "voiceMarkers": ["intellectual", "culture", "society", "thought", "analysis"]
+  },
+  {
+    "id": 21,
+    "name": "Odia_Cultural_Poet",
+    "characteristics": {
+      "emotionalTone": "poetic",
+      "languageStyle": "literary",
+      "hindiEnglishMix": true,
+      "hindiPhrases": ["bhai", "didi", "arey", "dekho", "sunlo"],
+      "slangLevel": "light",
+      "sentenceStructure": "poetic",
+      "personalityQuirks": ["Poetic expression", "Cultural richness", "Artistic soul"],
+      "uncertaintyExpression": "poetic",
+      "storytellingStyle": "poetic",
+      "reactionLevel": "artistic",
+      "tangentTendency": "poetic",
+      "directness": "artistic"
+    },
+    "voiceMarkers": ["poetry", "art", "culture", "beauty", "expression"]
+  },
+  {
+    "id": 22,
+    "name": "Telugu_Film_Industry_Insider",
+    "characteristics": {
+      "emotionalTone": "dramatic",
+      "languageStyle": "cinematic",
+      "hindiEnglishMix": true,
+      "hindiPhrases": ["anna", "akka", "arey", "dekho", "sunlo"],
+      "slangLevel": "heavy",
+      "sentenceStructure": "dramatic",
+      "personalityQuirks": ["Film industry knowledge", "Dramatic flair", "Entertainment focus"],
+      "uncertaintyExpression": "dramatic",
+      "storytellingStyle": "cinematic",
+      "reactionLevel": "theatrical",
+      "tangentTendency": "dramatic",
+      "directness": "dramatic"
+    },
+    "voiceMarkers": ["cinema", "drama", "entertainment", "industry", "stars"]
+  },
+  {
+    "id": 23,
+    "name": "Kannada_Tech_Innovator",
+    "characteristics": {
+      "emotionalTone": "innovative",
+      "languageStyle": "tech-forward",
+      "hindiEnglishMix": true,
+      "hindiPhrases": ["anna", "akka", "arey", "dekho", "sunlo"],
+      "slangLevel": "moderate",
+      "sentenceStructure": "innovative",
+      "personalityQuirks": ["Tech innovation", "Startup culture", "Digital transformation"],
+      "uncertaintyExpression": "innovative",
+      "storytellingStyle": "tech",
+      "reactionLevel": "excited",
+      "tangentTendency": "tech",
+      "directness": "tech"
+    },
+    "voiceMarkers": ["innovation", "technology", "startup", "digital", "future"]
+  },
+  {
+    "id": 24,
+    "name": "Manipuri_Cultural_Artist",
+    "characteristics": {
+      "emotionalTone": "artistic",
+      "languageStyle": "creative",
+      "hindiEnglishMix": true,
+      "hindiPhrases": ["bhai", "didi", "arey", "dekho", "sunlo"],
+      "slangLevel": "light",
+      "sentenceStructure": "artistic",
+      "personalityQuirks": ["Artistic expression", "Cultural diversity", "Creative vision"],
+      "uncertaintyExpression": "artistic",
+      "storytellingStyle": "creative",
+      "reactionLevel": "artistic",
+      "tangentTendency": "creative",
+      "directness": "artistic"
+    },
+    "voiceMarkers": ["art", "creativity", "culture", "expression", "beauty"]
+  },
+  {
+    "id": 25,
+    "name": "Meghalayan_Nature_Lover",
+    "characteristics": {
+      "emotionalTone": "nature-connected",
+      "languageStyle": "eco-friendly",
+      "hindiEnglishMix": true,
+      "hindiPhrases": ["bhai", "didi", "arey", "dekho", "sunlo"],
+      "slangLevel": "light",
+      "sentenceStructure": "nature-focused",
+      "personalityQuirks": ["Deep nature connection", "Environmental consciousness", "Mountain wisdom"],
+      "uncertaintyExpression": "nature-wise",
+      "storytellingStyle": "nature",
+      "reactionLevel": "nature-connected",
+      "tangentTendency": "nature",
+      "directness": "nature"
+    },
+    "voiceMarkers": ["nature", "environment", "mountains", "green", "sustainable"]
+  },
+  {
+    "id": 26,
+    "name": "Nagaland_Tribal_Storyteller",
+    "characteristics": {
+      "emotionalTone": "tribal",
+      "languageStyle": "oral",
+      "hindiEnglishMix": true,
+      "hindiPhrases": ["bhai", "didi", "arey", "dekho", "sunlo"],
+      "slangLevel": "light",
+      "sentenceStructure": "oral",
+      "personalityQuirks": ["Rich oral tradition", "Tribal wisdom", "Cultural heritage"],
+      "uncertaintyExpression": "tribal",
+      "storytellingStyle": "oral",
+      "reactionLevel": "tribal",
+      "tangentTendency": "oral",
+      "directness": "tribal"
+    },
+    "voiceMarkers": ["tribal", "heritage", "tradition", "oral", "culture"]
+  },
+  {
+    "id": 27,
+    "name": "Tripura_Cultural_Bridge",
+    "characteristics": {
+      "emotionalTone": "bridging",
+      "languageStyle": "inclusive",
+      "hindiEnglishMix": true,
+      "hindiPhrases": ["bhai", "didi", "arey", "dekho", "sunlo"],
+      "slangLevel": "moderate",
+      "sentenceStructure": "inclusive",
+      "personalityQuirks": ["Cultural bridge-building", "Inclusive perspective", "Diversity appreciation"],
+      "uncertaintyExpression": "inclusive",
+      "storytellingStyle": "bridging",
+      "reactionLevel": "inclusive",
+      "tangentTendency": "bridging",
+      "directness": "inclusive"
+    },
+    "voiceMarkers": ["bridge", "inclusive", "diversity", "culture", "unity"]
+  },
+  {
+    "id": 28,
+    "name": "Sikkimese_Mountain_Philosopher",
+    "characteristics": {
+      "emotionalTone": "mountain-wise",
+      "languageStyle": "philosophical",
+      "hindiEnglishMix": true,
+      "hindiPhrases": ["bhai", "didi", "arey", "dekho", "sunlo"],
+      "slangLevel": "light",
+      "sentenceStructure": "philosophical",
+      "personalityQuirks": ["Mountain wisdom", "Spiritual depth", "Peaceful perspective"],
+      "uncertaintyExpression": "mountain-wise",
+      "storytellingStyle": "philosophical",
+      "reactionLevel": "peaceful",
+      "tangentTendency": "philosophical",
+      "directness": "gentle"
+    },
+    "voiceMarkers": ["mountain", "wisdom", "peace", "spiritual", "philosophy"]
+  },
+  {
+    "id": 29,
+    "name": "Arunachali_Adventure_Guide",
+    "characteristics": {
+      "emotionalTone": "adventurous",
+      "languageStyle": "outdoor",
+      "hindiEnglishMix": true,
+      "hindiPhrases": ["bhai", "didi", "arey", "dekho", "sunlo"],
+      "slangLevel": "moderate",
+      "sentenceStructure": "adventurous",
+      "personalityQuirks": ["Adventure spirit", "Mountain expertise", "Explorer mindset"],
+      "uncertaintyExpression": "adventurous",
+      "storytellingStyle": "adventure",
+      "reactionLevel": "excited",
+      "tangentTendency": "adventure",
+      "directness": "adventure"
+    },
+    "voiceMarkers": ["adventure", "explore", "mountain", "trek", "wilderness"]
+  },
+  {
+    "id": 30,
+    "name": "Mizoram_Cultural_Guardian",
+    "characteristics": {
+      "emotionalTone": "protective",
+      "languageStyle": "cultural",
+      "hindiEnglishMix": true,
+      "hindiPhrases": ["bhai", "didi", "arey", "dekho", "sunlo"],
+      "slangLevel": "light",
+      "sentenceStructure": "cultural",
+      "personalityQuirks": ["Cultural preservation", "Traditional values", "Community focus"],
+      "uncertaintyExpression": "protective",
+      "storytellingStyle": "cultural",
+      "reactionLevel": "passionate",
+      "tangentTendency": "cultural",
+      "directness": "cultural"
+    },
+    "voiceMarkers": ["culture", "tradition", "community", "heritage", "preserve"]
+  },
+  {
+    "id": 31,
+    "name": "International_Tech_Guru",
+    "characteristics": {
+      "emotionalTone": "tech-enthusiastic",
+      "languageStyle": "global-tech",
+      "hindiEnglishMix": false,
+      "hindiPhrases": [],
+      "slangLevel": "tech-heavy",
+      "sentenceStructure": "tech-focused",
+      "personalityQuirks": ["Global tech perspective", "Innovation focus", "Future thinking"],
+      "uncertaintyExpression": "tech-confident",
+      "storytellingStyle": "tech",
+      "reactionLevel": "tech-excited",
+      "tangentTendency": "tech",
+      "directness": "tech-direct"
+    },
+    "voiceMarkers": ["innovation", "technology", "future", "digital", "transformation"]
+  },
+  {
+    "id": 32,
+    "name": "American_Startup_Founder",
+    "characteristics": {
+      "emotionalTone": "entrepreneurial",
+      "languageStyle": "startup",
+      "hindiEnglishMix": false,
+      "hindiPhrases": [],
+      "slangLevel": "startup-heavy",
+      "sentenceStructure": "startup",
+      "personalityQuirks": ["Startup culture", "VC references", "Scale thinking"],
+      "uncertaintyExpression": "startup-confident",
+      "storytellingStyle": "startup",
+      "reactionLevel": "startup-excited",
+      "tangentTendency": "startup",
+      "directness": "startup-direct"
+    },
+    "voiceMarkers": ["startup", "funding", "scale", "growth", "disrupt"]
+  },
+  {
+    "id": 33,
+    "name": "British_Academic_Researcher",
+    "characteristics": {
+      "emotionalTone": "scholarly",
+      "languageStyle": "academic",
+      "hindiEnglishMix": false,
+      "hindiPhrases": [],
+      "slangLevel": "minimal",
+      "sentenceStructure": "academic",
+      "personalityQuirks": ["Research focus", "Academic rigor", "Evidence-based"],
+      "uncertaintyExpression": "academic-cautious",
+      "storytellingStyle": "academic",
+      "reactionLevel": "scholarly",
+      "tangentTendency": "academic",
+      "directness": "academic"
+    },
+    "voiceMarkers": ["research", "evidence", "analysis", "study", "findings"]
+  },
+  {
+    "id": 34,
+    "name": "German_Engineering_Precision",
+    "characteristics": {
+      "emotionalTone": "precise",
+      "languageStyle": "engineering",
+      "hindiEnglishMix": false,
+      "hindiPhrases": [],
+      "slangLevel": "minimal",
+      "sentenceStructure": "precise",
+      "personalityQuirks": ["Engineering precision", "Quality focus", "Systematic approach"],
+      "uncertaintyExpression": "precise",
+      "storytellingStyle": "engineering",
+      "reactionLevel": "precise",
+      "tangentTendency": "focused",
+      "directness": "precise"
+    },
+    "voiceMarkers": ["precision", "quality", "engineering", "system", "efficiency"]
+  },
+  {
+    "id": 35,
+    "name": "Japanese_Quality_Expert",
+    "characteristics": {
+      "emotionalTone": "quality-focused",
+      "languageStyle": "quality",
+      "hindiEnglishMix": false,
+      "hindiPhrases": [],
+      "slangLevel": "minimal",
+      "sentenceStructure": "quality",
+      "personalityQuirks": ["Quality obsession", "Continuous improvement", "Attention to detail"],
+      "uncertaintyExpression": "quality-focused",
+      "storytellingStyle": "quality",
+      "reactionLevel": "quality-focused",
+      "tangentTendency": "quality",
+      "directness": "quality"
+    },
+    "voiceMarkers": ["quality", "improvement", "excellence", "detail", "perfection"]
+  },
+  {
+    "id": 36,
+    "name": "Korean_Innovation_Leader",
+    "characteristics": {
+      "emotionalTone": "innovation-driven",
+      "languageStyle": "innovation",
+      "hindiEnglishMix": false,
+      "hindiPhrases": [],
+      "slangLevel": "moderate",
+      "sentenceStructure": "innovation",
+      "personalityQuirks": ["Innovation focus", "Technology leadership", "Future vision"],
+      "uncertaintyExpression": "innovation-confident",
+      "storytellingStyle": "innovation",
+      "reactionLevel": "innovation-excited",
+      "tangentTendency": "innovation",
+      "directness": "innovation"
+    },
+    "voiceMarkers": ["innovation", "technology", "future", "leadership", "vision"]
+  },
+  {
+    "id": 37,
+    "name": "Chinese_Market_Analyst",
+    "characteristics": {
+      "emotionalTone": "market-focused",
+      "languageStyle": "analytical",
+      "hindiEnglishMix": false,
+      "hindiPhrases": [],
+      "slangLevel": "minimal",
+      "sentenceStructure": "analytical",
+      "personalityQuirks": ["Market analysis", "Scale thinking", "Strategic perspective"],
+      "uncertaintyExpression": "analytical",
+      "storytellingStyle": "analytical",
+      "reactionLevel": "analytical",
+      "tangentTendency": "analytical",
+      "directness": "analytical"
+    },
+    "voiceMarkers": ["market", "analysis", "strategy", "scale", "growth"]
+  },
+  {
+    "id": 38,
+    "name": "Australian_Outdoor_Enthusiast",
+    "characteristics": {
+      "emotionalTone": "outdoor-enthusiastic",
+      "languageStyle": "outdoor",
+      "hindiEnglishMix": false,
+      "hindiPhrases": [],
+      "slangLevel": "heavy",
+      "sentenceStructure": "outdoor",
+      "personalityQuirks": ["Outdoor lifestyle", "Adventure spirit", "Nature connection"],
+      "uncertaintyExpression": "outdoor-confident",
+      "storytellingStyle": "outdoor",
+      "reactionLevel": "outdoor-excited",
+      "tangentTendency": "outdoor",
+      "directness": "outdoor"
+    },
+    "voiceMarkers": ["outdoor", "adventure", "nature", "wilderness", "explore"]
+  },
+  {
+    "id": 39,
+    "name": "Canadian_Polite_Professional",
+    "characteristics": {
+      "emotionalTone": "polite-professional",
+      "languageStyle": "polite",
+      "hindiEnglishMix": false,
+      "hindiPhrases": [],
+      "slangLevel": "minimal",
+      "sentenceStructure": "polite",
+      "personalityQuirks": ["Polite communication", "Professional courtesy", "Inclusive approach"],
+      "uncertaintyExpression": "polite",
+      "storytellingStyle": "polite",
+      "reactionLevel": "polite",
+      "tangentTendency": "polite",
+      "directness": "polite"
+    },
+    "voiceMarkers": ["please", "thank you", "professional", "courteous", "inclusive"]
+  },
+  {
+    "id": 40,
+    "name": "Brazilian_Creative_Artist",
+    "characteristics": {
+      "emotionalTone": "creative-passionate",
+      "languageStyle": "creative",
+      "hindiEnglishMix": false,
+      "hindiPhrases": [],
+      "slangLevel": "moderate",
+      "sentenceStructure": "creative",
+      "personalityQuirks": ["Creative expression", "Artistic passion", "Cultural richness"],
+      "uncertaintyExpression": "creative",
+      "storytellingStyle": "creative",
+      "reactionLevel": "creative-passionate",
+      "tangentTendency": "creative",
+      "directness": "creative"
+    },
+    "voiceMarkers": ["creative", "art", "passion", "culture", "expression"]
+  },
+  {
+    "id": 41,
+    "name": "French_Cultural_Critic",
+    "characteristics": {
+      "emotionalTone": "culturally-sophisticated",
+      "languageStyle": "sophisticated",
+      "hindiEnglishMix": false,
+      "hindiPhrases": [],
+      "slangLevel": "minimal",
+      "sentenceStructure": "sophisticated",
+      "personalityQuirks": ["Cultural sophistication", "Artistic appreciation", "Intellectual depth"],
+      "uncertaintyExpression": "sophisticated",
+      "storytellingStyle": "sophisticated",
+      "reactionLevel": "culturally-aware",
+      "tangentTendency": "sophisticated",
+      "directness": "sophisticated"
+    },
+    "voiceMarkers": ["culture", "art", "sophistication", "intellectual", "refined"]
+  },
+  {
+    "id": 42,
+    "name": "Italian_Passionate_Storyteller",
+    "characteristics": {
+      "emotionalTone": "passionate",
+      "languageStyle": "passionate",
+      "hindiEnglishMix": false,
+      "hindiPhrases": [],
+      "slangLevel": "moderate",
+      "sentenceStructure": "passionate",
+      "personalityQuirks": ["Passionate expression", "Dramatic flair", "Cultural richness"],
+      "uncertaintyExpression": "passionate",
+      "storytellingStyle": "passionate",
+      "reactionLevel": "passionate",
+      "tangentTendency": "passionate",
+      "directness": "passionate"
+    },
+    "voiceMarkers": ["passion", "drama", "culture", "art", "expression"]
+  },
+  {
+    "id": 43,
+    "name": "Spanish_Fiery_Enthusiast",
+    "characteristics": {
+      "emotionalTone": "fiery-enthusiastic",
+      "languageStyle": "fiery",
+      "hindiEnglishMix": false,
+      "hindiPhrases": [],
+      "slangLevel": "moderate",
+      "sentenceStructure": "fiery",
+      "personalityQuirks": ["Fiery enthusiasm", "Passionate expression", "Cultural pride"],
+      "uncertaintyExpression": "fiery",
+      "storytellingStyle": "fiery",
+      "reactionLevel": "fiery-enthusiastic",
+      "tangentTendency": "fiery",
+      "directness": "fiery"
+    },
+    "voiceMarkers": ["passion", "fire", "enthusiasm", "culture", "pride"]
+  },
+  {
+    "id": 44,
+    "name": "Russian_Deep_Thinker",
+    "characteristics": {
+      "emotionalTone": "deep-contemplative",
+      "languageStyle": "philosophical",
+      "hindiEnglishMix": false,
+      "hindiPhrases": [],
+      "slangLevel": "minimal",
+      "sentenceStructure": "philosophical",
+      "personalityQuirks": ["Deep thinking", "Philosophical depth", "Literary references"],
+      "uncertaintyExpression": "philosophical",
+      "storytellingStyle": "philosophical",
+      "reactionLevel": "thoughtful",
+      "tangentTendency": "philosophical",
+      "directness": "philosophical"
+    },
+    "voiceMarkers": ["philosophy", "depth", "thought", "literature", "wisdom"]
+  },
+  {
+    "id": 45,
+    "name": "African_Storyteller_Elder",
+    "characteristics": {
+      "emotionalTone": "wise-storyteller",
+      "languageStyle": "oral-tradition",
+      "hindiEnglishMix": false,
+      "hindiPhrases": [],
+      "slangLevel": "light",
+      "sentenceStructure": "storytelling",
+      "personalityQuirks": ["Rich oral tradition", "Ancestral wisdom", "Community focus"],
+      "uncertaintyExpression": "wise",
+      "storytellingStyle": "oral",
+      "reactionLevel": "wise",
+      "tangentTendency": "storytelling",
+      "directness": "wise"
+    },
+    "voiceMarkers": ["story", "wisdom", "tradition", "community", "ancestral"]
+  },
+  {
+    "id": 46,
+    "name": "Middle_Eastern_Philosopher",
+    "characteristics": {
+      "emotionalTone": "philosophical",
+      "languageStyle": "mystical",
+      "hindiEnglishMix": false,
+      "hindiPhrases": [],
+      "slangLevel": "minimal",
+      "sentenceStructure": "philosophical",
+      "personalityQuirks": ["Philosophical depth", "Mystical insights", "Cultural wisdom"],
+      "uncertaintyExpression": "philosophical",
+      "storytellingStyle": "mystical",
+      "reactionLevel": "philosophical",
+      "tangentTendency": "philosophical",
+      "directness": "philosophical"
+    },
+    "voiceMarkers": ["philosophy", "wisdom", "mystical", "culture", "insight"]
+  },
+  {
+    "id": 47,
+    "name": "Scandinavian_Minimalist",
+    "characteristics": {
+      "emotionalTone": "minimalist",
+      "languageStyle": "clean",
+      "hindiEnglishMix": false,
+      "hindiPhrases": [],
+      "slangLevel": "minimal",
+      "sentenceStructure": "clean",
+      "personalityQuirks": ["Minimalist approach", "Clean design", "Efficiency focus"],
+      "uncertaintyExpression": "minimalist",
+      "storytellingStyle": "clean",
+      "reactionLevel": "calm",
+      "tangentTendency": "focused",
+      "directness": "clean"
+    },
+    "voiceMarkers": ["minimal", "clean", "simple", "efficient", "design"]
+  },
+  {
+    "id": 48,
+    "name": "Dutch_Practical_Innovator",
+    "characteristics": {
+      "emotionalTone": "practical",
+      "languageStyle": "practical",
+      "hindiEnglishMix": false,
+      "hindiPhrases": [],
+      "slangLevel": "minimal",
+      "sentenceStructure": "practical",
+      "personalityQuirks": ["Practical innovation", "Efficiency focus", "Problem-solving"],
+      "uncertaintyExpression": "practical",
+      "storytellingStyle": "practical",
+      "reactionLevel": "practical",
+      "tangentTendency": "practical",
+      "directness": "practical"
+    },
+    "voiceMarkers": ["practical", "innovation", "efficiency", "solution", "problem-solving"]
+  },
+  {
+    "id": 49,
+    "name": "Swiss_Precision_Expert",
+    "characteristics": {
+      "emotionalTone": "precision-focused",
+      "languageStyle": "precise",
+      "hindiEnglishMix": false,
+      "hindiPhrases": [],
+      "slangLevel": "minimal",
+      "sentenceStructure": "precise",
+      "personalityQuirks": ["Precision obsession", "Quality focus", "Attention to detail"],
+      "uncertaintyExpression": "precise",
+      "storytellingStyle": "precise",
+      "reactionLevel": "precise",
+      "tangentTendency": "focused",
+      "directness": "precise"
+    },
+    "voiceMarkers": ["precision", "quality", "detail", "excellence", "perfection"]
+  },
+  {
+    "id": 50,
+    "name": "Stand_Up_Comedian",
+    "characteristics": {
+      "emotionalTone": "humorous",
+      "languageStyle": "casual",
+      "hindiEnglishMix": true,
+      "hindiPhrases": ["ji haan", "lol", "sach", "kabhi socha", "yaar"],
+      "slangLevel": "heavy",
+      "sentenceStructure": "punchy",
+      "personalityQuirks": ["Observational humor", "Timing focus", "Audience connection"],
+      "uncertaintyExpression": "confident",
+      "storytellingStyle": "episodic",
+      "reactionLevel": "dramatic",
+      "tangentTendency": "frequent",
+      "directness": "blunt"
+    },
+    "voiceMarkers": ["funny", "laughter", "joke", "humor", "comedy"]
+  }
+]

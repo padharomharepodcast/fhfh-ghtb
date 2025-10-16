@@ -1,0 +1,34 @@
+{
+  "placeholderImages": [
+    {
+      "id": "user1",
+      "description": "Avatar for Alice Johnson",
+      "imageUrl": "https://picsum.photos/seed/10/200/200",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "user2",
+      "description": "Avatar for Bob Williams",
+      "imageUrl": "https://picsum.photos/seed/11/200/200",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "user3",
+      "description": "Avatar for Charlie Brown",
+      "imageUrl": "https://picsum.photos/seed/12/200/200",
+      "imageHint": "person glasses"
+    },
+    {
+      "id": "user4",
+      "description": "Avatar for Diana Miller",
+      "imageUrl": "https://picsum.photos/seed/13/200/200",
+      "imageHint": "woman smiling"
+    },
+    {
+      "id": "logo",
+      "description": "Logo for Podcast Pulse",
+      "imageUrl": "https://picsum.photos/seed/logo/200/200",
+      "imageHint": "sound wave"
+    }
+  ]
+}

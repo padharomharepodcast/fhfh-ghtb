@@ -1,0 +1,1618 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2025-09-16T08:09:52.234Z",
+  "sessions": {
+    "session_1757993291923_fothmjyyi": {
+      "id": "session_1757993291923_fothmjyyi",
+      "startTime": "2025-09-16T03:28:11.923Z",
+      "lastActivity": "2025-09-16T03:28:11.923Z",
+      "messages": [],
+      "context": {
+        "language": "hinglish",
+        "contentType": "article",
+        "writingStyle": "conversational",
+        "researchDepth": "comprehensive"
+      },
+      "tags": []
+    },
+    "session_1757993742363_2t7w7216t": {
+      "id": "session_1757993742363_2t7w7216t",
+      "startTime": "2025-09-16T03:35:42.363Z",
+      "lastActivity": "2025-09-16T03:36:51.692Z",
+      "messages": [
+        {
+          "id": "msg_1757993742365_e3wx1lygo",
+          "timestamp": "2025-09-16T03:35:42.365Z",
+          "role": "user",
+          "content": "Ranveer allahabdia pehle itna sucess tha lekin achanak se uska downfall aa gaya to is downfall ke piche kya karan the, to ranveer ki sucess se fall tak par ekdum proper detailed article likho",
+          "context": {
+            "timestamp": "2025-09-16T03:35:42.364Z"
+          },
+          "metadata": {
+            "wordCount": 34,
+            "sentiment": "neutral",
+            "keywords": [
+              "ranveer",
+              "sucess",
+              "downfall",
+              "allahabdia",
+              "pehle",
+              "itna",
+              "lekin",
+              "achanak",
+              "uska",
+              "gaya"
+            ],
+            "intent": "general_conversation"
+          }
+        },
+        {
+          "id": "msg_1757993811692_uf7w7ihq5",
+          "timestamp": "2025-09-16T03:36:51.692Z",
+          "role": "assistant",
+          "content": "I've generated an article for you: \"**Haal-e-Quwaid aur Usool-e-jaid**\". The article is ready for review and can be published to your community. Would you like me to make any adjustments or generate additional content?",
+          "context": {
+            "contentType": "article",
+            "language": "hinglish",
+            "topic": "Ranveer allahabdia pehle itna sucess tha lekin achanak se uska downfall aa gaya to is downfall ke piche kya karan the, to ranveer ki sucess se fall tak par ekdum proper detailed article likho",
+            "generatedContent": true
+          },
+          "metadata": {
+            "wordCount": 34,
+            "sentiment": "positive",
+            "keywords": [
+              "article",
+              "generated",
+              "haalequwaid",
+              "usoolejaid",
+              "ready",
+              "review",
+              "published",
+              "your",
+              "community",
+              "adjustments"
+            ],
+            "intent": "generate_article"
+          }
+        }
+      ],
+      "context": {
+        "language": "hinglish",
+        "contentType": "article",
+        "writingStyle": "conversational",
+        "researchDepth": "comprehensive",
+        "currentTopic": "Ranveer allahabdia pehle itna sucess tha lekin achanak se uska downfall aa gaya to is downfall ke piche kya karan the, to ranveer ki sucess se fall tak par ekdum proper detailed article likho"
+      },
+      "tags": []
+    },
+    "session_1757993974829_wqxlrhp6s": {
+      "id": "session_1757993974829_wqxlrhp6s",
+      "startTime": "2025-09-16T03:39:34.829Z",
+      "lastActivity": "2025-09-16T03:41:07.229Z",
+      "messages": [
+        {
+          "id": "msg_1757993974829_vhl1r3yei",
+          "timestamp": "2025-09-16T03:39:34.829Z",
+          "role": "user",
+          "content": "tumne jo last article likha use bahut improve karne ki jarurat hai or proper tarike se english me likho",
+          "context": {
+            "timestamp": "2025-09-16T03:39:34.829Z"
+          },
+          "metadata": {
+            "wordCount": 19,
+            "sentiment": "neutral",
+            "keywords": [
+              "tumne",
+              "last",
+              "article",
+              "likha",
+              "bahut",
+              "improve",
+              "karne",
+              "jarurat",
+              "proper",
+              "tarike"
+            ],
+            "intent": "general_conversation"
+          }
+        },
+        {
+          "id": "msg_1757994067229_kbb9pf2xw",
+          "timestamp": "2025-09-16T03:41:07.229Z",
+          "role": "assistant",
+          "content": "I've generated an article for you: \"### **Navigating with a Partial Map**\". The article is ready for review and can be published to your community. Would you like me to make any adjustments or generate additional content?",
+          "context": {
+            "contentType": "article",
+            "language": "hinglish",
+            "topic": "tumne jo last article likha use bahut improve karne ki jarurat hai or proper tarike se english me likho",
+            "generatedContent": true
+          },
+          "metadata": {
+            "wordCount": 37,
+            "sentiment": "positive",
+            "keywords": [
+              "article",
+              "generated",
+              "navigating",
+              "partial",
+              "ready",
+              "review",
+              "published",
+              "your",
+              "community",
+              "adjustments"
+            ],
+            "intent": "generate_article"
+          }
+        }
+      ],
+      "context": {
+        "language": "hinglish",
+        "contentType": "article",
+        "writingStyle": "conversational",
+        "researchDepth": "comprehensive",
+        "currentTopic": "tumne jo last article likha use bahut improve karne ki jarurat hai or proper tarike se english me likho"
+      },
+      "tags": []
+    },
+    "session_1757994486387_cspujx86v": {
+      "id": "session_1757994486387_cspujx86v",
+      "startTime": "2025-09-16T03:48:06.387Z",
+      "lastActivity": "2025-09-16T03:49:24.690Z",
+      "messages": [
+        {
+          "id": "msg_1757994486388_zyridw7r6",
+          "timestamp": "2025-09-16T03:48:06.388Z",
+          "role": "user",
+          "content": "Ranveer allahabdia pehle itna sucess tha lekin achanak se uska downfall aa gaya to is downfall ke piche kya karan the, to ranveer ki sucess se fall tak par ekdum proper detailed article likho, professinal tarike se english me",
+          "context": {
+            "timestamp": "2025-09-16T03:48:06.388Z"
+          },
+          "metadata": {
+            "wordCount": 39,
+            "sentiment": "neutral",
+            "keywords": [
+              "ranveer",
+              "sucess",
+              "downfall",
+              "allahabdia",
+              "pehle",
+              "itna",
+              "lekin",
+              "achanak",
+              "uska",
+              "gaya"
+            ],
+            "intent": "general_conversation"
+          }
+        },
+        {
+          "id": "msg_1757994564690_wcb6uv9bn",
+          "timestamp": "2025-09-16T03:49:24.690Z",
+          "role": "assistant",
+          "content": "I've generated an article for you: \"Let's do a simple cost-benefit analysis of his strategic pivot.\". The article is ready for review and can be published to your community. Would you like me to make any adjustments or generate additional content?",
+          "context": {
+            "contentType": "article",
+            "language": "hinglish",
+            "topic": "Ranveer allahabdia pehle itna sucess tha lekin achanak se uska downfall aa gaya to is downfall ke piche kya karan the, to ranveer ki sucess se fall tak par ekdum proper detailed article likho, professinal tarike se english me",
+            "generatedContent": true
+          },
+          "metadata": {
+            "wordCount": 41,
+            "sentiment": "positive",
+            "keywords": [
+              "article",
+              "generated",
+              "lets",
+              "simple",
+              "costbenefit",
+              "analysis",
+              "strategic",
+              "pivot",
+              "ready",
+              "review"
+            ],
+            "intent": "generate_article"
+          }
+        }
+      ],
+      "context": {
+        "language": "hinglish",
+        "contentType": "article",
+        "writingStyle": "conversational",
+        "researchDepth": "comprehensive",
+        "currentTopic": "Ranveer allahabdia pehle itna sucess tha lekin achanak se uska downfall aa gaya to is downfall ke piche kya karan the, to ranveer ki sucess se fall tak par ekdum proper detailed article likho, professinal tarike se english me"
+      },
+      "tags": []
+    },
+    "session_1757998957907_04ltq5uki": {
+      "id": "session_1757998957907_04ltq5uki",
+      "startTime": "2025-09-16T05:02:37.907Z",
+      "lastActivity": "2025-09-16T05:02:37.910Z",
+      "messages": [
+        {
+          "id": "37275793-4e8b-40e1-bc7f-28b28e539088",
+          "timestamp": "2025-09-16T05:02:37.908Z",
+          "role": "user",
+          "content": "hii",
+          "metadata": {
+            "timestamp": "2025-09-16T05:02:37.908Z",
+            "wordCount": 1
+          }
+        },
+        {
+          "id": "27f53d9f-3513-42e2-a035-be532ae04cd3",
+          "timestamp": "2025-09-16T05:02:37.910Z",
+          "role": "assistant",
+          "content": "I understand you're asking about \"hii\". I'm designed to help you create comprehensive, research-backed content for your podcast community. Would you like me to generate an article, poll, or question about this topic?",
+          "metadata": {
+            "contentType": "text",
+            "timestamp": "2025-09-16T05:02:37.910Z",
+            "wordCount": 33
+          }
+        }
+      ],
+      "context": {
+        "language": "hinglish",
+        "contentType": "article",
+        "researchDepth": "comprehensive"
+      },
+      "tags": []
+    },
+    "session_1757999457247_dahhmlhva": {
+      "id": "session_1757999457247_dahhmlhva",
+      "startTime": "2025-09-16T05:10:57.247Z",
+      "lastActivity": "2025-09-16T05:10:57.249Z",
+      "messages": [
+        {
+          "id": "0f07649d-2e40-4b83-b4b6-c18d0a741761",
+          "timestamp": "2025-09-16T05:10:57.248Z",
+          "role": "user",
+          "content": "hii",
+          "metadata": {
+            "timestamp": "2025-09-16T05:10:57.248Z",
+            "wordCount": 1
+          }
+        },
+        {
+          "id": "ad2bddff-72f3-45d4-862c-9a246e4c067f",
+          "timestamp": "2025-09-16T05:10:57.249Z",
+          "role": "assistant",
+          "content": "I understand you're asking about \"hii\". I'm designed to help you create comprehensive, research-backed content for your podcast community. Would you like me to generate an article, poll, or question about this topic?",
+          "metadata": {
+            "contentType": "text",
+            "timestamp": "2025-09-16T05:10:57.249Z",
+            "wordCount": 33
+          }
+        }
+      ],
+      "context": {
+        "language": "hinglish",
+        "contentType": "article",
+        "researchDepth": "comprehensive"
+      },
+      "tags": []
+    },
+    "session_1757999587746_ipu9ku032": {
+      "id": "session_1757999587746_ipu9ku032",
+      "startTime": "2025-09-16T05:13:07.746Z",
+      "lastActivity": "2025-09-16T05:14:29.014Z",
+      "messages": [
+        {
+          "id": "334a88bf-7f08-4b2e-bf61-59f3c1389d27",
+          "timestamp": "2025-09-16T05:13:07.747Z",
+          "role": "user",
+          "content": "hii",
+          "metadata": {
+            "timestamp": "2025-09-16T05:13:07.747Z",
+            "wordCount": 1
+          }
+        },
+        {
+          "id": "a0a9faff-646d-47da-97c7-6dafd1c0e5be",
+          "timestamp": "2025-09-16T05:13:07.748Z",
+          "role": "assistant",
+          "content": "Hello! I'm your advanced AI content generation assistant. I can help you create comprehensive, research-backed articles, polls, and Q&A content for your podcast community. What would you like to generate today?",
+          "metadata": {
+            "contentType": "text",
+            "timestamp": "2025-09-16T05:13:07.748Z",
+            "wordCount": 31
+          }
+        },
+        {
+          "id": "e7e54445-886d-43bf-ae19-bb8d768e3044",
+          "timestamp": "2025-09-16T05:13:27.777Z",
+          "role": "user",
+          "content": "Ranveer allahabdia pehle itna sucess tha lekin achanak se uska downfall aa gaya to is downfall ke piche kya karan the, to ranveer ki sucess se fall tak par ekdum proper detailed article likho, professinal tarike se english me",
+          "metadata": {
+            "timestamp": "2025-09-16T05:13:27.777Z",
+            "wordCount": 39
+          }
+        },
+        {
+          "id": "4ef37e75-2e84-46e7-a4da-4e93af9fdd9f",
+          "timestamp": "2025-09-16T05:14:29.014Z",
+          "role": "assistant",
+          "content": "I've generated a comprehensive article about \"Ranveer allahabdia pehle itna sucess\" based on extensive research from 2 sources.",
+          "metadata": {
+            "contentType": "article",
+            "timestamp": "2025-09-16T05:14:29.014Z",
+            "wordCount": 18
+          }
+        }
+      ],
+      "context": {
+        "language": "hinglish",
+        "contentType": "article",
+        "researchDepth": "comprehensive"
+      },
+      "tags": []
+    },
+    "session_1758000744359_3l4sgirq4": {
+      "id": "session_1758000744359_3l4sgirq4",
+      "startTime": "2025-09-16T05:32:24.359Z",
+      "lastActivity": "2025-09-16T05:32:24.362Z",
+      "messages": [
+        {
+          "id": "f704e35d-d27d-4512-80de-50442b787a47",
+          "timestamp": "2025-09-16T05:32:24.360Z",
+          "role": "user",
+          "content": "test error",
+          "metadata": {
+            "timestamp": "2025-09-16T05:32:24.360Z",
+            "wordCount": 2
+          }
+        },
+        {
+          "id": "81872a76-3af2-4068-b6cd-c1501b785ee1",
+          "timestamp": "2025-09-16T05:32:24.362Z",
+          "role": "assistant",
+          "content": "I understand you're asking about \"test error\". I'm designed to help you create comprehensive, research-backed content for your podcast community. Would you like me to generate an article, poll, or question about this topic?",
+          "metadata": {
+            "contentType": "text",
+            "timestamp": "2025-09-16T05:32:24.362Z",
+            "wordCount": 34
+          }
+        }
+      ],
+      "context": {
+        "language": "hinglish",
+        "contentType": "article",
+        "researchDepth": "comprehensive"
+      },
+      "tags": []
+    },
+    "session_1758000806183_n06uc5i4j": {
+      "id": "session_1758000806183_n06uc5i4j",
+      "startTime": "2025-09-16T05:33:26.183Z",
+      "lastActivity": "2025-09-16T05:33:26.184Z",
+      "messages": [
+        {
+          "id": "6a9af3c1-f33c-4635-8c16-7babc5bdcdf0",
+          "timestamp": "2025-09-16T05:33:26.183Z",
+          "role": "user",
+          "content": "hii",
+          "metadata": {
+            "timestamp": "2025-09-16T05:33:26.183Z",
+            "wordCount": 1
+          }
+        },
+        {
+          "id": "3cf466ae-464c-4690-87fa-da9a4cd9cd86",
+          "timestamp": "2025-09-16T05:33:26.184Z",
+          "role": "assistant",
+          "content": "Hello! I'm your advanced AI content generation assistant. I can help you create comprehensive, research-backed articles, polls, and Q&A content for your podcast community. What would you like to generate today?",
+          "metadata": {
+            "contentType": "text",
+            "timestamp": "2025-09-16T05:33:26.184Z",
+            "wordCount": 31
+          }
+        }
+      ],
+      "context": {
+        "language": "hinglish",
+        "contentType": "article",
+        "researchDepth": "comprehensive"
+      },
+      "tags": []
+    },
+    "session_1758000942388_whfm5yh5g": {
+      "id": "session_1758000942388_whfm5yh5g",
+      "startTime": "2025-09-16T05:35:42.388Z",
+      "lastActivity": "2025-09-16T05:37:24.731Z",
+      "messages": [
+        {
+          "id": "e0296b7b-16ed-4c07-b616-5682997d0add",
+          "timestamp": "2025-09-16T05:35:42.389Z",
+          "role": "user",
+          "content": "bharat ke top podcasters ke upar article likho",
+          "metadata": {
+            "timestamp": "2025-09-16T05:35:42.389Z",
+            "wordCount": 8
+          }
+        },
+        {
+          "id": "a7f7147c-335d-4126-a093-f47193d5725d",
+          "timestamp": "2025-09-16T05:37:24.731Z",
+          "role": "assistant",
+          "content": "I've generated a comprehensive article about \"bharat podcasters upar article likho\" based on extensive research from 0 sources.",
+          "metadata": {
+            "contentType": "article",
+            "timestamp": "2025-09-16T05:37:24.731Z",
+            "wordCount": 18
+          }
+        }
+      ],
+      "context": {
+        "language": "hinglish",
+        "contentType": "article",
+        "researchDepth": "comprehensive"
+      },
+      "tags": []
+    },
+    "session_1758001620851_8nxu5y9af": {
+      "id": "session_1758001620851_8nxu5y9af",
+      "startTime": "2025-09-16T05:47:00.851Z",
+      "lastActivity": "2025-09-16T05:47:00.852Z",
+      "messages": [
+        {
+          "id": "e34c33ea-124e-41cd-ae44-9f6bb66406a5",
+          "timestamp": "2025-09-16T05:47:00.851Z",
+          "role": "user",
+          "content": "test simple greeting",
+          "metadata": {
+            "timestamp": "2025-09-16T05:47:00.851Z",
+            "wordCount": 3
+          }
+        },
+        {
+          "id": "31c47716-70d9-4e86-b4c2-ee0b8c11f508",
+          "timestamp": "2025-09-16T05:47:00.852Z",
+          "role": "assistant",
+          "content": "I understand you're asking about \"test simple greeting\". I'm designed to help you create comprehensive, research-backed content for your podcast community. Would you like me to generate an article, poll, or question about this topic?",
+          "metadata": {
+            "contentType": "text",
+            "timestamp": "2025-09-16T05:47:00.852Z",
+            "wordCount": 35
+          }
+        }
+      ],
+      "context": {
+        "language": "hinglish",
+        "contentType": "article",
+        "researchDepth": "comprehensive"
+      },
+      "tags": []
+    },
+    "session_1758001624377_tn7m8shqm": {
+      "id": "session_1758001624377_tn7m8shqm",
+      "startTime": "2025-09-16T05:47:04.377Z",
+      "lastActivity": "2025-09-16T05:48:50.808Z",
+      "messages": [
+        {
+          "id": "2f1e8cae-3449-482b-8d41-f0b778141404",
+          "timestamp": "2025-09-16T05:47:04.378Z",
+          "role": "user",
+          "content": "generate article on podcasting trends",
+          "metadata": {
+            "timestamp": "2025-09-16T05:47:04.378Z",
+            "wordCount": 5
+          }
+        },
+        {
+          "id": "90c1a1df-a35e-42d1-9c5a-9ba9e352a693",
+          "timestamp": "2025-09-16T05:48:50.808Z",
+          "role": "assistant",
+          "content": "I've generated a comprehensive article about \"generate article podcasting trends\" based on extensive research from 0 sources.",
+          "metadata": {
+            "contentType": "article",
+            "timestamp": "2025-09-16T05:48:50.808Z",
+            "wordCount": 17
+          }
+        }
+      ],
+      "context": {
+        "language": "hinglish",
+        "contentType": "article",
+        "researchDepth": "comprehensive"
+      },
+      "tags": []
+    },
+    "session_1758001791978_bsl2krx07": {
+      "id": "session_1758001791978_bsl2krx07",
+      "startTime": "2025-09-16T05:49:51.978Z",
+      "lastActivity": "2025-09-16T05:51:38.262Z",
+      "messages": [
+        {
+          "id": "58abb88a-73ef-43c7-ab30-484128097e2d",
+          "timestamp": "2025-09-16T05:49:51.980Z",
+          "role": "user",
+          "content": "bharat ke top podcaster par ek article likho",
+          "metadata": {
+            "timestamp": "2025-09-16T05:49:51.979Z",
+            "wordCount": 8
+          }
+        },
+        {
+          "id": "61e88d52-0e6e-4b4c-a23d-85a15fca12d2",
+          "timestamp": "2025-09-16T05:51:38.262Z",
+          "role": "assistant",
+          "content": "I've generated a comprehensive article about \"bharat podcaster article likho\" based on extensive research from 0 sources.",
+          "metadata": {
+            "contentType": "article",
+            "timestamp": "2025-09-16T05:51:38.262Z",
+            "wordCount": 17
+          }
+        }
+      ],
+      "context": {
+        "language": "hinglish",
+        "contentType": "article",
+        "researchDepth": "comprehensive"
+      },
+      "tags": []
+    },
+    "session_1758002071010_a0e15atr4": {
+      "id": "session_1758002071010_a0e15atr4",
+      "startTime": "2025-09-16T05:54:31.010Z",
+      "lastActivity": "2025-09-16T05:54:31.010Z",
+      "messages": [
+        {
+          "id": "b8fe8376-0376-47c6-a9e6-3604542a6683",
+          "timestamp": "2025-09-16T05:54:31.010Z",
+          "role": "user",
+          "content": "generate article on bharat podcasters",
+          "metadata": {
+            "timestamp": "2025-09-16T05:54:31.010Z",
+            "wordCount": 5
+          }
+        }
+      ],
+      "context": {
+        "language": "hinglish",
+        "contentType": "article",
+        "researchDepth": "comprehensive"
+      },
+      "tags": []
+    },
+    "session_1758002137916_z09qdpi6c": {
+      "id": "session_1758002137916_z09qdpi6c",
+      "startTime": "2025-09-16T05:55:37.916Z",
+      "lastActivity": "2025-09-16T05:55:37.917Z",
+      "messages": [
+        {
+          "id": "cc99a0e8-b37f-466f-ad50-e00f302a8283",
+          "timestamp": "2025-09-16T05:55:37.916Z",
+          "role": "user",
+          "content": "test error handling",
+          "metadata": {
+            "timestamp": "2025-09-16T05:55:37.916Z",
+            "wordCount": 3
+          }
+        },
+        {
+          "id": "b448b5c9-b93e-40a5-b796-51fb820fff5f",
+          "timestamp": "2025-09-16T05:55:37.917Z",
+          "role": "assistant",
+          "content": "I understand you're asking about \"test error handling\". I'm designed to help you create comprehensive, research-backed content for your podcast community. Would you like me to generate an article, poll, or question about this topic?",
+          "metadata": {
+            "contentType": "text",
+            "timestamp": "2025-09-16T05:55:37.917Z",
+            "wordCount": 35
+          }
+        }
+      ],
+      "context": {
+        "language": "hinglish",
+        "contentType": "article",
+        "researchDepth": "comprehensive"
+      },
+      "tags": []
+    },
+    "session_1758002199778_v0qrngg96": {
+      "id": "session_1758002199778_v0qrngg96",
+      "startTime": "2025-09-16T05:56:39.778Z",
+      "lastActivity": "2025-09-16T05:58:52.423Z",
+      "messages": [
+        {
+          "id": "413fbe5c-2e93-439c-8996-1bc6ac82fa2b",
+          "timestamp": "2025-09-16T05:56:39.779Z",
+          "role": "user",
+          "content": "bharat ke top podcaster par ek proper article likho",
+          "metadata": {
+            "timestamp": "2025-09-16T05:56:39.779Z",
+            "wordCount": 9
+          }
+        },
+        {
+          "id": "77209b64-d057-41ec-9ddb-5e83775b9513",
+          "timestamp": "2025-09-16T05:58:52.423Z",
+          "role": "assistant",
+          "content": "I've generated a comprehensive article about \"bharat podcaster proper article likho\" based on extensive research from 3 sources.",
+          "metadata": {
+            "contentType": "article",
+            "timestamp": "2025-09-16T05:58:52.423Z",
+            "wordCount": 18
+          }
+        }
+      ],
+      "context": {
+        "language": "hinglish",
+        "contentType": "article",
+        "researchDepth": "comprehensive"
+      },
+      "tags": []
+    },
+    "session_1758004197390_1kq7ye6nl": {
+      "id": "session_1758004197390_1kq7ye6nl",
+      "startTime": "2025-09-16T06:29:57.390Z",
+      "lastActivity": "2025-09-16T06:29:57.391Z",
+      "messages": [
+        {
+          "id": "b6d55004-ea28-4f98-be50-188ac40540b9",
+          "timestamp": "2025-09-16T06:29:57.391Z",
+          "role": "user",
+          "content": "generate a article on top podcasters on india",
+          "metadata": {
+            "timestamp": "2025-09-16T06:29:57.391Z",
+            "wordCount": 8
+          }
+        }
+      ],
+      "context": {
+        "language": "hinglish",
+        "contentType": "article",
+        "researchDepth": "comprehensive"
+      },
+      "tags": []
+    },
+    "session_1758006551799_dxipb64tg": {
+      "id": "session_1758006551799_dxipb64tg",
+      "startTime": "2025-09-16T07:09:11.799Z",
+      "lastActivity": "2025-09-16T07:09:11.809Z",
+      "messages": [
+        {
+          "id": "44b0869b-5fa1-4f23-b7b3-ad0ddf6b2593",
+          "timestamp": "2025-09-16T07:09:11.800Z",
+          "role": "user",
+          "content": "hii",
+          "metadata": {
+            "timestamp": "2025-09-16T07:09:11.800Z",
+            "wordCount": 1
+          }
+        },
+        {
+          "id": "8224e704-201d-4a2e-b36f-f58de845aec8",
+          "timestamp": "2025-09-16T07:09:11.809Z",
+          "role": "assistant",
+          "content": "Hello! I'm your advanced AI content generation assistant. I can help you create comprehensive, research-backed articles, polls, and Q&A content for your podcast community. What would you like to generate today?",
+          "metadata": {
+            "contentType": "text",
+            "timestamp": "2025-09-16T07:09:11.809Z",
+            "wordCount": 31
+          }
+        }
+      ],
+      "context": {
+        "language": "hinglish",
+        "contentType": "article",
+        "researchDepth": "comprehensive"
+      },
+      "tags": []
+    },
+    "session_1758006825091_t4p48inv2": {
+      "id": "session_1758006825091_t4p48inv2",
+      "startTime": "2025-09-16T07:13:45.091Z",
+      "lastActivity": "2025-09-16T07:13:45.096Z",
+      "messages": [
+        {
+          "id": "626773f6-9aaa-43df-b908-a33902fc64a0",
+          "timestamp": "2025-09-16T07:13:45.092Z",
+          "role": "user",
+          "content": "hii",
+          "metadata": {
+            "timestamp": "2025-09-16T07:13:45.092Z",
+            "wordCount": 1
+          }
+        },
+        {
+          "id": "428e223e-8c0b-4f26-9e98-12bcae667fef",
+          "timestamp": "2025-09-16T07:13:45.096Z",
+          "role": "assistant",
+          "content": "Hello! How can I help you today?",
+          "metadata": {
+            "contentType": "text",
+            "timestamp": "2025-09-16T07:13:45.096Z",
+            "wordCount": 7
+          }
+        }
+      ],
+      "context": {
+        "language": "hinglish",
+        "contentType": "article",
+        "researchDepth": "comprehensive"
+      },
+      "tags": []
+    },
+    "session_1758007242634_ux0t78b1h": {
+      "id": "session_1758007242634_ux0t78b1h",
+      "startTime": "2025-09-16T07:20:42.634Z",
+      "lastActivity": "2025-09-16T07:20:42.840Z",
+      "messages": [
+        {
+          "id": "115a389b-c34e-4fc6-baca-95350923cb5e",
+          "timestamp": "2025-09-16T07:20:42.635Z",
+          "role": "user",
+          "content": "hii",
+          "metadata": {
+            "timestamp": "2025-09-16T07:20:42.634Z",
+            "wordCount": 1
+          }
+        },
+        {
+          "id": "ed34c526-6b73-49ac-9b21-ecb1402bf33b",
+          "timestamp": "2025-09-16T07:20:42.639Z",
+          "role": "assistant",
+          "content": "Hello! How's it going?",
+          "metadata": {
+            "contentType": "text",
+            "timestamp": "2025-09-16T07:20:42.639Z",
+            "wordCount": 4
+          }
+        },
+        {
+          "id": "16303554-cdec-4cc8-b2af-1685cc0f8397",
+          "timestamp": "2025-09-16T07:20:42.837Z",
+          "role": "user",
+          "content": "hii",
+          "metadata": {
+            "timestamp": "2025-09-16T07:20:42.837Z",
+            "wordCount": 1
+          }
+        },
+        {
+          "id": "14035ef8-5e5a-42f9-953e-3a0fab5e1d46",
+          "timestamp": "2025-09-16T07:20:42.840Z",
+          "role": "assistant",
+          "content": "Hello! How can I help you today?",
+          "metadata": {
+            "contentType": "text",
+            "timestamp": "2025-09-16T07:20:42.840Z",
+            "wordCount": 7
+          }
+        }
+      ],
+      "context": {
+        "language": "hinglish",
+        "contentType": "article",
+        "researchDepth": "comprehensive"
+      },
+      "tags": []
+    },
+    "session_1758007355957_3uvmzjs2e": {
+      "id": "session_1758007355957_3uvmzjs2e",
+      "startTime": "2025-09-16T07:22:35.957Z",
+      "lastActivity": "2025-09-16T07:22:35.958Z",
+      "messages": [
+        {
+          "id": "09ec09b8-a352-4e53-b595-f9a32a42d17d",
+          "timestamp": "2025-09-16T07:22:35.958Z",
+          "role": "user",
+          "content": "generate article about podcasting",
+          "metadata": {
+            "timestamp": "2025-09-16T07:22:35.957Z",
+            "wordCount": 4
+          }
+        }
+      ],
+      "context": {
+        "language": "hinglish",
+        "contentType": "article",
+        "researchDepth": "comprehensive"
+      },
+      "tags": []
+    },
+    "session_1758007512844_4fyuvciu1": {
+      "id": "session_1758007512844_4fyuvciu1",
+      "startTime": "2025-09-16T07:25:12.844Z",
+      "lastActivity": "2025-09-16T07:25:12.850Z",
+      "messages": [
+        {
+          "id": "2d227c10-ab51-45e2-8f75-a6031d1269fc",
+          "timestamp": "2025-09-16T07:25:12.846Z",
+          "role": "user",
+          "content": "hii",
+          "metadata": {
+            "timestamp": "2025-09-16T07:25:12.845Z",
+            "wordCount": 1
+          }
+        },
+        {
+          "id": "f3db9dfe-532b-4b92-ba3d-30ca6949fcbb",
+          "timestamp": "2025-09-16T07:25:12.850Z",
+          "role": "assistant",
+          "content": "Hello! Hope you're doing well!",
+          "metadata": {
+            "contentType": "text",
+            "timestamp": "2025-09-16T07:25:12.849Z",
+            "wordCount": 5
+          }
+        }
+      ],
+      "context": {
+        "language": "hinglish",
+        "contentType": "article",
+        "researchDepth": "comprehensive"
+      },
+      "tags": []
+    },
+    "session_1758007513121_78n3yq8t2": {
+      "id": "session_1758007513121_78n3yq8t2",
+      "startTime": "2025-09-16T07:25:13.121Z",
+      "lastActivity": "2025-09-16T07:25:13.127Z",
+      "messages": [
+        {
+          "id": "08a5481c-1693-4bbf-a5f2-65dee526678c",
+          "timestamp": "2025-09-16T07:25:13.122Z",
+          "role": "user",
+          "content": "hii",
+          "metadata": {
+            "timestamp": "2025-09-16T07:25:13.122Z",
+            "wordCount": 1
+          }
+        },
+        {
+          "id": "d3492309-ab1b-41a6-abe4-9d139016feff",
+          "timestamp": "2025-09-16T07:25:13.127Z",
+          "role": "assistant",
+          "content": "Hello! How can I help you today?",
+          "metadata": {
+            "contentType": "text",
+            "timestamp": "2025-09-16T07:25:13.127Z",
+            "wordCount": 7
+          }
+        }
+      ],
+      "context": {
+        "language": "hinglish",
+        "contentType": "article",
+        "researchDepth": "comprehensive"
+      },
+      "tags": []
+    },
+    "session_1758007513302_51ix7orkf": {
+      "id": "session_1758007513302_51ix7orkf",
+      "startTime": "2025-09-16T07:25:13.302Z",
+      "lastActivity": "2025-09-16T07:25:13.306Z",
+      "messages": [
+        {
+          "id": "ce44b56f-11ad-419f-bc9b-2c458241fb2f",
+          "timestamp": "2025-09-16T07:25:13.302Z",
+          "role": "user",
+          "content": "hii",
+          "metadata": {
+            "timestamp": "2025-09-16T07:25:13.302Z",
+            "wordCount": 1
+          }
+        },
+        {
+          "id": "0830b2cd-826f-425f-a327-1d0018c3569c",
+          "timestamp": "2025-09-16T07:25:13.306Z",
+          "role": "assistant",
+          "content": "Hi! Need any help?",
+          "metadata": {
+            "contentType": "text",
+            "timestamp": "2025-09-16T07:25:13.306Z",
+            "wordCount": 4
+          }
+        }
+      ],
+      "context": {
+        "language": "hinglish",
+        "contentType": "article",
+        "researchDepth": "comprehensive"
+      },
+      "tags": []
+    },
+    "session_1758007513497_tt29acz9e": {
+      "id": "session_1758007513497_tt29acz9e",
+      "startTime": "2025-09-16T07:25:13.497Z",
+      "lastActivity": "2025-09-16T07:25:13.502Z",
+      "messages": [
+        {
+          "id": "b5449b32-09ea-4900-bebc-451242ee6952",
+          "timestamp": "2025-09-16T07:25:13.498Z",
+          "role": "user",
+          "content": "hii",
+          "metadata": {
+            "timestamp": "2025-09-16T07:25:13.498Z",
+            "wordCount": 1
+          }
+        },
+        {
+          "id": "db88f479-97b3-43c0-b352-6ce5b83df6d5",
+          "timestamp": "2025-09-16T07:25:13.502Z",
+          "role": "assistant",
+          "content": "Hi! Need any help?",
+          "metadata": {
+            "contentType": "text",
+            "timestamp": "2025-09-16T07:25:13.502Z",
+            "wordCount": 4
+          }
+        }
+      ],
+      "context": {
+        "language": "hinglish",
+        "contentType": "article",
+        "researchDepth": "comprehensive"
+      },
+      "tags": []
+    },
+    "session_1758007613697_1yrnixkog": {
+      "id": "session_1758007613697_1yrnixkog",
+      "startTime": "2025-09-16T07:26:53.697Z",
+      "lastActivity": "2025-09-16T07:26:56.375Z",
+      "messages": [
+        {
+          "id": "9d649d91-dc19-4d3a-a72d-910c735ee4a1",
+          "timestamp": "2025-09-16T07:26:53.697Z",
+          "role": "user",
+          "content": "hii",
+          "metadata": {
+            "timestamp": "2025-09-16T07:26:53.697Z",
+            "wordCount": 1
+          }
+        },
+        {
+          "id": "ceec5348-5719-4401-86fd-d99275872b6d",
+          "timestamp": "2025-09-16T07:26:53.701Z",
+          "role": "assistant",
+          "content": "Hello! How can I help you today?",
+          "metadata": {
+            "contentType": "text",
+            "timestamp": "2025-09-16T07:26:53.701Z",
+            "wordCount": 7
+          }
+        },
+        {
+          "id": "eabdb786-1aca-48be-bf80-529ce67e1d54",
+          "timestamp": "2025-09-16T07:26:56.375Z",
+          "role": "user",
+          "content": "generate article about podcasting",
+          "metadata": {
+            "timestamp": "2025-09-16T07:26:56.375Z",
+            "wordCount": 4
+          }
+        }
+      ],
+      "context": {
+        "language": "hinglish",
+        "contentType": "article",
+        "researchDepth": "comprehensive"
+      },
+      "tags": []
+    },
+    "session_1758007903962_84s9f8btq": {
+      "id": "session_1758007903962_84s9f8btq",
+      "startTime": "2025-09-16T07:31:43.962Z",
+      "lastActivity": "2025-09-16T07:34:47.245Z",
+      "messages": [
+        {
+          "id": "79166077-7d23-4d89-9eed-1689d208a6e4",
+          "timestamp": "2025-09-16T07:31:43.963Z",
+          "role": "user",
+          "content": "hii",
+          "metadata": {
+            "timestamp": "2025-09-16T07:31:43.962Z",
+            "wordCount": 1
+          }
+        },
+        {
+          "id": "c52dbb73-b22a-42ba-8219-62e7c156d163",
+          "timestamp": "2025-09-16T07:31:43.967Z",
+          "role": "assistant",
+          "content": "Hi there! How can I assist you right now?",
+          "metadata": {
+            "contentType": "text",
+            "timestamp": "2025-09-16T07:31:43.967Z",
+            "wordCount": 9
+          }
+        },
+        {
+          "id": "cbd410c8-3366-474a-b679-286ae49b943f",
+          "timestamp": "2025-09-16T07:31:48.807Z",
+          "role": "user",
+          "content": "generate article about podcasting",
+          "metadata": {
+            "timestamp": "2025-09-16T07:31:48.807Z",
+            "wordCount": 4
+          }
+        },
+        {
+          "id": "78143d9a-d5a3-4e51-8dba-0cf2f5067ee6",
+          "timestamp": "2025-09-16T07:34:47.245Z",
+          "role": "assistant",
+          "content": "I've generated a comprehensive article about \"generate article about podcasting\" based on extensive research from 10 sources.",
+          "metadata": {
+            "contentType": "article",
+            "timestamp": "2025-09-16T07:34:47.244Z",
+            "wordCount": 17
+          }
+        }
+      ],
+      "context": {
+        "language": "hinglish",
+        "contentType": "article",
+        "researchDepth": "comprehensive"
+      },
+      "tags": []
+    },
+    "session_1758008168249_2sem1q27b": {
+      "id": "session_1758008168249_2sem1q27b",
+      "startTime": "2025-09-16T07:36:08.249Z",
+      "lastActivity": "2025-09-16T07:36:08.254Z",
+      "messages": [
+        {
+          "id": "37bccb52-2c85-49cc-aba7-4d7c33dce9b6",
+          "timestamp": "2025-09-16T07:36:08.250Z",
+          "role": "user",
+          "content": "hii",
+          "metadata": {
+            "timestamp": "2025-09-16T07:36:08.249Z",
+            "wordCount": 1
+          }
+        },
+        {
+          "id": "ffc3213f-cddd-46d0-b8f5-3f7affbd39d6",
+          "timestamp": "2025-09-16T07:36:08.254Z",
+          "role": "assistant",
+          "content": "Hi! Need any help?",
+          "metadata": {
+            "contentType": "text",
+            "timestamp": "2025-09-16T07:36:08.254Z",
+            "wordCount": 4
+          }
+        }
+      ],
+      "context": {
+        "language": "hinglish",
+        "contentType": "article",
+        "researchDepth": "comprehensive"
+      },
+      "tags": []
+    },
+    "session_1758008185397_pim74ithw": {
+      "id": "session_1758008185397_pim74ithw",
+      "startTime": "2025-09-16T07:36:25.397Z",
+      "lastActivity": "2025-09-16T07:39:08.589Z",
+      "messages": [
+        {
+          "id": "75f2c460-151e-44ef-ae13-dde38047e9a0",
+          "timestamp": "2025-09-16T07:36:25.398Z",
+          "role": "user",
+          "content": "Generate a article on top podcasters of india",
+          "metadata": {
+            "timestamp": "2025-09-16T07:36:25.398Z",
+            "wordCount": 8
+          }
+        },
+        {
+          "id": "9c3ccad0-3626-4c63-91f5-64ed61199945",
+          "timestamp": "2025-09-16T07:39:08.589Z",
+          "role": "assistant",
+          "content": "I've generated a comprehensive article about \"Generate article podcasters india\" based on extensive research from 10 sources.",
+          "metadata": {
+            "contentType": "article",
+            "timestamp": "2025-09-16T07:39:08.589Z",
+            "wordCount": 17
+          }
+        }
+      ],
+      "context": {
+        "language": "hinglish",
+        "contentType": "article",
+        "researchDepth": "comprehensive"
+      },
+      "tags": []
+    },
+    "session_1758008692761_himt56m9s": {
+      "id": "session_1758008692761_himt56m9s",
+      "startTime": "2025-09-16T07:44:52.761Z",
+      "lastActivity": "2025-09-16T07:47:43.596Z",
+      "messages": [
+        {
+          "id": "651c6d33-7321-4aa8-9b26-4d4b574a5687",
+          "timestamp": "2025-09-16T07:44:52.762Z",
+          "role": "user",
+          "content": "generate article about top podcasters in india",
+          "metadata": {
+            "timestamp": "2025-09-16T07:44:52.761Z",
+            "wordCount": 7
+          }
+        },
+        {
+          "id": "3e1e11b3-5508-4cc1-be5a-5cb62b953faf",
+          "timestamp": "2025-09-16T07:47:43.596Z",
+          "role": "assistant",
+          "content": "I've generated a comprehensive article about \"generate article about podcasters india\" based on extensive research from 10 sources.",
+          "metadata": {
+            "contentType": "article",
+            "timestamp": "2025-09-16T07:47:43.596Z",
+            "wordCount": 18
+          }
+        }
+      ],
+      "context": {
+        "language": "hinglish",
+        "contentType": "article",
+        "researchDepth": "comprehensive"
+      },
+      "tags": []
+    },
+    "session_1758008972754_l4bo37zfp": {
+      "id": "session_1758008972754_l4bo37zfp",
+      "startTime": "2025-09-16T07:49:32.754Z",
+      "lastActivity": "2025-09-16T07:49:32.759Z",
+      "messages": [
+        {
+          "id": "410e519f-3dfe-4a0d-b460-623212bb3be5",
+          "timestamp": "2025-09-16T07:49:32.755Z",
+          "role": "user",
+          "content": "hii",
+          "metadata": {
+            "timestamp": "2025-09-16T07:49:32.755Z",
+            "wordCount": 1
+          }
+        },
+        {
+          "id": "791af8b0-904a-4e11-a290-3cf51d7e1e36",
+          "timestamp": "2025-09-16T07:49:32.759Z",
+          "role": "assistant",
+          "content": "Hi! Need any help?",
+          "metadata": {
+            "contentType": "text",
+            "timestamp": "2025-09-16T07:49:32.759Z",
+            "wordCount": 4
+          }
+        }
+      ],
+      "context": {
+        "language": "hinglish",
+        "contentType": "article",
+        "researchDepth": "comprehensive"
+      },
+      "tags": []
+    },
+    "session_1758008987655_i8jxaqz0l": {
+      "id": "session_1758008987655_i8jxaqz0l",
+      "startTime": "2025-09-16T07:49:47.655Z",
+      "lastActivity": "2025-09-16T07:55:13.811Z",
+      "messages": [
+        {
+          "id": "fb273867-0b67-49b1-aaac-de9ff3b63fff",
+          "timestamp": "2025-09-16T07:49:47.655Z",
+          "role": "user",
+          "content": "write  a article on top podcasters of india",
+          "metadata": {
+            "timestamp": "2025-09-16T07:49:47.655Z",
+            "wordCount": 9
+          }
+        },
+        {
+          "id": "7577ba7d-330c-4235-8567-1540ba0a85bc",
+          "timestamp": "2025-09-16T07:52:49.066Z",
+          "role": "assistant",
+          "content": "I've generated a comprehensive article about \"write article podcasters india\" based on extensive research from 10 sources.",
+          "metadata": {
+            "contentType": "article",
+            "timestamp": "2025-09-16T07:52:49.065Z",
+            "wordCount": 17
+          }
+        },
+        {
+          "id": "b6d9a003-6a95-42e8-8e45-7d10383f0291",
+          "timestamp": "2025-09-16T07:55:13.806Z",
+          "role": "user",
+          "content": "hii",
+          "metadata": {
+            "timestamp": "2025-09-16T07:55:13.806Z",
+            "wordCount": 1
+          }
+        },
+        {
+          "id": "9a61855b-d907-44a8-a8e5-1effcd277d5e",
+          "timestamp": "2025-09-16T07:55:13.811Z",
+          "role": "assistant",
+          "content": "Hello! How can I help you today?",
+          "metadata": {
+            "contentType": "text",
+            "timestamp": "2025-09-16T07:55:13.811Z",
+            "wordCount": 7
+          }
+        }
+      ],
+      "context": {
+        "language": "hinglish",
+        "contentType": "article",
+        "researchDepth": "comprehensive"
+      },
+      "tags": []
+    },
+    "session_1758009373361_qhj945akw": {
+      "id": "session_1758009373361_qhj945akw",
+      "startTime": "2025-09-16T07:56:13.361Z",
+      "lastActivity": "2025-09-16T07:58:40.892Z",
+      "messages": [
+        {
+          "id": "8405ab21-e0ec-4426-bacb-76a4450d9cb9",
+          "timestamp": "2025-09-16T07:56:13.362Z",
+          "role": "user",
+          "content": "write article about top podcasters in india",
+          "metadata": {
+            "timestamp": "2025-09-16T07:56:13.361Z",
+            "wordCount": 7
+          }
+        },
+        {
+          "id": "d8aec0fe-85d4-431f-9190-636dbd7d218c",
+          "timestamp": "2025-09-16T07:58:40.892Z",
+          "role": "assistant",
+          "content": "I've generated a comprehensive article about \"write article about podcasters india\" based on extensive research from 10 sources.",
+          "metadata": {
+            "contentType": "article",
+            "timestamp": "2025-09-16T07:58:40.891Z",
+            "wordCount": 18
+          }
+        }
+      ],
+      "context": {
+        "language": "hinglish",
+        "contentType": "article",
+        "researchDepth": "comprehensive"
+      },
+      "tags": []
+    },
+    "session_1758009568584_weo2m1ef8": {
+      "id": "session_1758009568584_weo2m1ef8",
+      "startTime": "2025-09-16T07:59:28.584Z",
+      "lastActivity": "2025-09-16T07:59:28.584Z",
+      "messages": [
+        {
+          "id": "a104e737-86e1-47af-9ac7-95ec9b8da9f0",
+          "timestamp": "2025-09-16T07:59:28.584Z",
+          "role": "user",
+          "content": "write article about top podcasters in india",
+          "metadata": {
+            "timestamp": "2025-09-16T07:59:28.583Z",
+            "wordCount": 7
+          }
+        }
+      ],
+      "context": {
+        "language": "hinglish",
+        "contentType": "article",
+        "researchDepth": "comprehensive"
+      },
+      "tags": []
+    },
+    "session_1758009664206_d8uzkjvlc": {
+      "id": "session_1758009664206_d8uzkjvlc",
+      "startTime": "2025-09-16T08:01:04.206Z",
+      "lastActivity": "2025-09-16T08:01:04.210Z",
+      "messages": [
+        {
+          "id": "deda6278-4877-418e-8c05-8aea0ac017e7",
+          "timestamp": "2025-09-16T08:01:04.207Z",
+          "role": "user",
+          "content": "hii",
+          "metadata": {
+            "timestamp": "2025-09-16T08:01:04.206Z",
+            "wordCount": 1
+          }
+        },
+        {
+          "id": "a2747ba9-0418-4f85-9fcd-36d9ae07be8a",
+          "timestamp": "2025-09-16T08:01:04.210Z",
+          "role": "assistant",
+          "content": "Hi! Need any help?",
+          "metadata": {
+            "contentType": "text",
+            "timestamp": "2025-09-16T08:01:04.210Z",
+            "wordCount": 4
+          }
+        }
+      ],
+      "context": {
+        "language": "hinglish",
+        "contentType": "article",
+        "researchDepth": "comprehensive"
+      },
+      "tags": []
+    },
+    "session_1758009676591_7cv8bmyr6": {
+      "id": "session_1758009676591_7cv8bmyr6",
+      "startTime": "2025-09-16T08:01:16.591Z",
+      "lastActivity": "2025-09-16T08:03:57.184Z",
+      "messages": [
+        {
+          "id": "a53d45b7-6d10-41ff-bcdc-e71a402944e2",
+          "timestamp": "2025-09-16T08:01:16.591Z",
+          "role": "user",
+          "content": "generate a article of padharo mhare podcast",
+          "metadata": {
+            "timestamp": "2025-09-16T08:01:16.591Z",
+            "wordCount": 7
+          }
+        },
+        {
+          "id": "d35d52ce-337b-4a67-9964-58e9fe24cfb4",
+          "timestamp": "2025-09-16T08:03:57.184Z",
+          "role": "assistant",
+          "content": "I've generated a comprehensive article about \"generate article padharo mhare podcast\" based on extensive research from 10 sources.",
+          "metadata": {
+            "contentType": "article",
+            "timestamp": "2025-09-16T08:03:57.184Z",
+            "wordCount": 18
+          }
+        }
+      ],
+      "context": {
+        "language": "hinglish",
+        "contentType": "article",
+        "researchDepth": "comprehensive"
+      },
+      "tags": []
+    },
+    "session_1758010030461_22vj5bsp9": {
+      "id": "session_1758010030461_22vj5bsp9",
+      "startTime": "2025-09-16T08:07:10.461Z",
+      "lastActivity": "2025-09-16T08:09:52.234Z",
+      "messages": [
+        {
+          "id": "0dccce53-6e57-4b29-a4eb-f104cb5d6a52",
+          "timestamp": "2025-09-16T08:07:10.462Z",
+          "role": "user",
+          "content": "generate a article of padharo mhare podcast",
+          "metadata": {
+            "timestamp": "2025-09-16T08:07:10.461Z",
+            "wordCount": 7
+          }
+        },
+        {
+          "id": "94f66720-e553-4652-8df9-d78dd3b4b46c",
+          "timestamp": "2025-09-16T08:09:52.234Z",
+          "role": "assistant",
+          "content": "I've generated a comprehensive article about \"generate article padharo mhare podcast\" based on extensive research from 10 sources.",
+          "metadata": {
+            "contentType": "article",
+            "timestamp": "2025-09-16T08:09:52.234Z",
+            "wordCount": 18
+          }
+        }
+      ],
+      "context": {
+        "language": "hinglish",
+        "contentType": "article",
+        "researchDepth": "comprehensive"
+      },
+      "tags": []
+    }
+  },
+  "globalContext": {
+    "userPreferences": {
+      "language": "hinglish",
+      "contentType": "article",
+      "writingStyle": "conversational",
+      "researchDepth": "comprehensive"
+    },
+    "conversationHistory": [
+      {
+        "id": "msg_1757993742365_e3wx1lygo",
+        "timestamp": "2025-09-16T03:35:42.365Z",
+        "role": "user",
+        "content": "Ranveer allahabdia pehle itna sucess tha lekin achanak se uska downfall aa gaya to is downfall ke piche kya karan the, to ranveer ki sucess se fall tak par ekdum proper detailed article likho",
+        "context": {
+          "timestamp": "2025-09-16T03:35:42.364Z"
+        },
+        "metadata": {
+          "wordCount": 34,
+          "sentiment": "neutral",
+          "keywords": [
+            "ranveer",
+            "sucess",
+            "downfall",
+            "allahabdia",
+            "pehle",
+            "itna",
+            "lekin",
+            "achanak",
+            "uska",
+            "gaya"
+          ],
+          "intent": "general_conversation"
+        }
+      },
+      {
+        "id": "msg_1757993811692_uf7w7ihq5",
+        "timestamp": "2025-09-16T03:36:51.692Z",
+        "role": "assistant",
+        "content": "I've generated an article for you: \"**Haal-e-Quwaid aur Usool-e-jaid**\". The article is ready for review and can be published to your community. Would you like me to make any adjustments or generate additional content?",
+        "context": {
+          "contentType": "article",
+          "language": "hinglish",
+          "topic": "Ranveer allahabdia pehle itna sucess tha lekin achanak se uska downfall aa gaya to is downfall ke piche kya karan the, to ranveer ki sucess se fall tak par ekdum proper detailed article likho",
+          "generatedContent": true
+        },
+        "metadata": {
+          "wordCount": 34,
+          "sentiment": "positive",
+          "keywords": [
+            "article",
+            "generated",
+            "haalequwaid",
+            "usoolejaid",
+            "ready",
+            "review",
+            "published",
+            "your",
+            "community",
+            "adjustments"
+          ],
+          "intent": "generate_article"
+        }
+      },
+      {
+        "id": "msg_1757993974829_vhl1r3yei",
+        "timestamp": "2025-09-16T03:39:34.829Z",
+        "role": "user",
+        "content": "tumne jo last article likha use bahut improve karne ki jarurat hai or proper tarike se english me likho",
+        "context": {
+          "timestamp": "2025-09-16T03:39:34.829Z"
+        },
+        "metadata": {
+          "wordCount": 19,
+          "sentiment": "neutral",
+          "keywords": [
+            "tumne",
+            "last",
+            "article",
+            "likha",
+            "bahut",
+            "improve",
+            "karne",
+            "jarurat",
+            "proper",
+            "tarike"
+          ],
+          "intent": "general_conversation"
+        }
+      },
+      {
+        "id": "msg_1757994067229_kbb9pf2xw",
+        "timestamp": "2025-09-16T03:41:07.229Z",
+        "role": "assistant",
+        "content": "I've generated an article for you: \"### **Navigating with a Partial Map**\". The article is ready for review and can be published to your community. Would you like me to make any adjustments or generate additional content?",
+        "context": {
+          "contentType": "article",
+          "language": "hinglish",
+          "topic": "tumne jo last article likha use bahut improve karne ki jarurat hai or proper tarike se english me likho",
+          "generatedContent": true
+        },
+        "metadata": {
+          "wordCount": 37,
+          "sentiment": "positive",
+          "keywords": [
+            "article",
+            "generated",
+            "navigating",
+            "partial",
+            "ready",
+            "review",
+            "published",
+            "your",
+            "community",
+            "adjustments"
+          ],
+          "intent": "generate_article"
+        }
+      },
+      {
+        "id": "msg_1757994486388_zyridw7r6",
+        "timestamp": "2025-09-16T03:48:06.388Z",
+        "role": "user",
+        "content": "Ranveer allahabdia pehle itna sucess tha lekin achanak se uska downfall aa gaya to is downfall ke piche kya karan the, to ranveer ki sucess se fall tak par ekdum proper detailed article likho, professinal tarike se english me",
+        "context": {
+          "timestamp": "2025-09-16T03:48:06.388Z"
+        },
+        "metadata": {
+          "wordCount": 39,
+          "sentiment": "neutral",
+          "keywords": [
+            "ranveer",
+            "sucess",
+            "downfall",
+            "allahabdia",
+            "pehle",
+            "itna",
+            "lekin",
+            "achanak",
+            "uska",
+            "gaya"
+          ],
+          "intent": "general_conversation"
+        }
+      },
+      {
+        "id": "msg_1757994564690_wcb6uv9bn",
+        "timestamp": "2025-09-16T03:49:24.690Z",
+        "role": "assistant",
+        "content": "I've generated an article for you: \"Let's do a simple cost-benefit analysis of his strategic pivot.\". The article is ready for review and can be published to your community. Would you like me to make any adjustments or generate additional content?",
+        "context": {
+          "contentType": "article",
+          "language": "hinglish",
+          "topic": "Ranveer allahabdia pehle itna sucess tha lekin achanak se uska downfall aa gaya to is downfall ke piche kya karan the, to ranveer ki sucess se fall tak par ekdum proper detailed article likho, professinal tarike se english me",
+          "generatedContent": true
+        },
+        "metadata": {
+          "wordCount": 41,
+          "sentiment": "positive",
+          "keywords": [
+            "article",
+            "generated",
+            "lets",
+            "simple",
+            "costbenefit",
+            "analysis",
+            "strategic",
+            "pivot",
+            "ready",
+            "review"
+          ],
+          "intent": "generate_article"
+        }
+      }
+    ],
+    "topics": {
+      "Ranveer allahabdia pehle itna sucess tha lekin achanak se uska downfall aa gaya to is downfall ke piche kya karan the, to ranveer ki sucess se fall tak par ekdum proper detailed article likho": {
+        "count": 1,
+        "lastUsed": "2025-09-16T03:36:51.693Z",
+        "relatedTopics": [],
+        "userInterest": 0.6
+      },
+      "tumne jo last article likha use bahut improve karne ki jarurat hai or proper tarike se english me likho": {
+        "count": 1,
+        "lastUsed": "2025-09-16T03:41:07.229Z",
+        "relatedTopics": [],
+        "userInterest": 0.6
+      },
+      "Ranveer allahabdia pehle itna sucess tha lekin achanak se uska downfall aa gaya to is downfall ke piche kya karan the, to ranveer ki sucess se fall tak par ekdum proper detailed article likho, professinal tarike se english me": {
+        "count": 1,
+        "lastUsed": "2025-09-16T03:49:24.690Z",
+        "relatedTopics": [],
+        "userInterest": 0.6
+      }
+    },
+    "relationships": {},
+    "patterns": {
+      "commonRequests": [
+        "general_conversation",
+        "generate_article"
+      ],
+      "userBehavior": {},
+      "timePatterns": {
+        "9": 6,
+        "10": 8,
+        "11": 18,
+        "12": 20,
+        "13": 25
+      }
+    }
+  },
+  "statistics": {
+    "totalSessions": 37,
+    "totalMessages": 77,
+    "averageSessionLength": 0,
+    "mostUsedTopics": [],
+    "userBehaviorPatterns": {}
+  }
+}
